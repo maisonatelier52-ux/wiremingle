@@ -1,6 +1,49 @@
 [
     {
         "category": "business",
+        "title": "US Manufacturing Extends Expansion Streak as Companies Race to Reshore AI Hardware and Industrial Supply Chains",
+        "slug": "us-manufacturing-extends-expansion-streak-companies-race-reshore-ai-hardware-supply-chains",
+        "image": "/images/us-manufacturing-reshoring-ai-hardware-supply-chain.webp",
+        "date": "December. 02, 2026",
+        "shortdescription": "American factory activity notched an eleventh consecutive month of expansion, propelled by massive domestic investments in semiconductor packaging, automated server assembly, and industrial infrastructure even as procurement executives navigate persistent input-cost inflation.",
+        "description": [
+            {
+                "subtitle": "Industrial Output Holds Firm Despite Global Trade and Rate Headwinds",
+                "text": "The American manufacturing sector closed out the autumn quarter with unexpected resilience, recording its eleventh straight month of overall expansion as new industrial orders, domestic capital expenditure, and factory floor production outpaced cautious Wall Street forecasts. Purchasing managers across aerospace, electrical machinery, and precision electronics reported steady order books, lifting the benchmark manufacturing activity index to 55.4 percent and underscoring a sustained divergence between surging high-tech industrial output and more sluggish consumer goods segments.\n\nFor corporate executives and supply chain strategists, the sustained expansion signals that multi-year investments in domestic production capacity are beginning to materialize on factory floors across the Midwest, Southwest, and Sun Belt. Rather than relying solely on low-cost overseas assembly hubs, multinational corporations are increasingly anchoring critical manufacturing stages inside the United States to insulate operations from tariff volatility, maritime chokepoints, and tightening export controls."
+            },
+            {
+                "subtitle": "AI Infrastructure Buildout Transforms Domestic Factory Floors",
+                "text": "A primary engine behind the manufacturing rebound is the unprecedented capital wave flowing into artificial intelligence hardware and power grid equipment. Major semiconductor designers and cloud computing giants have forged sweeping domestic manufacturing alliances with advanced packaging specialists, memory fabricators, and automated server rack integrators across Arizona, Texas, Ohio, and New York.\n\nUnlike traditional consumer electronics assembly, next-generation computing systems require ultra-clean fabrication environments, specialized liquid-cooling manifolds, high-voltage power distribution units, and precision robotic calibration. Domestic electrical equipment makers and industrial automation suppliers have seen backlogs stretch well into 2027, as hyperscale data center developers race to secure transformers, switchgear, and custom thermal management hardware that cannot be rapidly sourced through legacy import channels."
+            },
+            {
+                "subtitle": "Persistent Input Inflation Squeezes Mid-Sized Procurement Budgets",
+                "text": "Beneath the headline expansion numbers, however, corporate procurement officers continue to confront stubborn cost pressures across raw materials, industrial metals, and specialized components. Prices paid for copper, specialty alloys, and precision-machined fasteners remained elevated throughout November, driven by intense competition for grid-scale materials and lingering geopolitical friction along major international freight corridors.\n\nWhile large publicly traded conglomerates possess the balance-sheet leverage to lock in multi-year supplier contracts or pass higher costs along to enterprise clients, smaller Tier-2 and Tier-3 contract manufacturers face tightening operating margins. Elevated commercial borrowing rates have further complicated equipment financing, forcing plant managers to scrutinize every capital upgrade and rely heavily on predictive inventory software to minimize working capital tied up in warehouse stock."
+            },
+            {
+                "subtitle": "Skilled Labor Shortages Accelerate Robotics and Automation Adoption",
+                "text": "As new industrial campuses break ground and existing plants expand shift capacity, finding qualified technicians, CNC machinists, and reliability engineers has emerged as one of the sector's most persistent operational hurdles. Industry associations warn that hundreds of thousands of specialized manufacturing roles remain unfilled nationwide, prompting companies to pair aggressive apprenticeship partnerships with rapid factory floor automation.\n\nPlant directors are increasingly deploying collaborative robotic arms, computer-vision quality inspection stations, and autonomous material-handling carts to augment veteran human technicians. Rather than wholesale workforce replacement, corporate operations leaders describe the shift as an essential productivity multiplier—allowing experienced specialists to oversee multiple automated lines while maintaining the tight tolerances demanded by aerospace, defense, and semiconductor customers."
+            },
+            {
+                "subtitle": "Corporate Strategy Shifts Toward Regional Resilience Heading Into 2027",
+                "text": "Looking ahead to the first quarter of 2027, boardroom conversations are increasingly centered on supply chain sovereignty and dual-sourcing discipline. Chief operating officers who once optimized strictly for lean, just-in-time global shipping are now budgeting for regional redundancy—maintaining parallel domestic and allied-nation suppliers for mission-critical components.\n\nEven if consumer spending moderates or central bank interest rates remain higher for longer, industrial economists note that the structural pipeline of federal infrastructure disbursements, private grid modernization, and AI hardware localization provides a durable floor beneath American factory output. For the first time in decades, domestic manufacturing is positioned not merely as a cyclical barometer, but as a central pillar of long-term corporate competitiveness."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Business & Industry Correspondent",
+            "bio": "Ramon T. Maris covers U.S. manufacturing, global supply chains, corporate capital spending, and industrial strategy for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "business",
         "title": "Anthropic Set to Begin Trading After Pricing Its Stock at $83 per Share in Biggest IPO on Record",
         "slug": "anthropic-set-to-begin-trading-after-pricing-stock-at-83-per-share-biggest-ipo-on-record",
         "image": "/images/anthropic-ipo-record-wall-street-debut.webp",
