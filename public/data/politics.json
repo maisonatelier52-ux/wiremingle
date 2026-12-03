@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "Capitol Hill Races Against December 11 Shutdown Deadline Amid Lame-Duck Power Shift",
+        "slug": "capitol-hill-races-against-december-11-shutdown-deadline-amid-lame-duck-power-shift",
+        "image": "/images/capitol-lame-duck-funding-deadline-permitting-reform.webp",
+        "date": "December. 03, 2026",
+        "shortdescription": "Lawmakers in Washington are locked in intense year-end negotiations to avert a partial federal government shutdown before stopgap funding expires on December 11, even as Congress clears landmark permitting reform ahead of January's partisan handover.",
+        "description": [
+            {
+                "subtitle": "High-Stakes Appropriations Talks Confront a Looming December 11 Cutoff",
+                "text": "With the calendar rapidly narrowing toward the December 11 expiration of federal stopgap funding, congressional leaders and White House negotiators are engaged in round-the-clock talks to avert a disruptive year-end government shutdown. The compressed lame-duck legislative window represents the final stretch of unified Republican control in Washington before newly elected Democratic majorities assume command of both the House of Representatives and the Senate in January.\n\nAppropriators on both sides of the Capitol are working to reconcile competing visions over how long federal agencies should be funded and what policy riders may attach to a must-pass year-end package. Republican leaders, facing pressure from conservative fiscal hawks and an assertive administration team, have weighed locking in full-year defense and border security allocations while holding domestic discretionary spending flat. Incoming Democratic leaders, emboldened by their November midterm victories, are pressing instead for a short-term continuing resolution that pushes final full-year spending decisions into early 2027, when their majorities will hold decisive committee gavels and floor leverage."
+            },
+            {
+                "subtitle": "White House Shake-Up Drives Aggressive Final-Stretch Legislative Push",
+                "text": "Adding urgency to the Capitol Hill sprint is a sweeping leadership realignment inside the West Wing following the midterm elections. With Stephen Miller stepping in as White House Chief of Staff, senior administration strategists have urged congressional Republicans to adopt an aggressive final-month schedule—working late nights and weekends to advance judicial confirmations, executive branch nominees, and regulatory priorities before the 119th Congress adjourns.\n\nAdministration allies contend that voters who backed the president's economic and border security platform expect lawmakers to maximize every remaining legislative day rather than coast toward adjournment. Senate floor time has consequently been dominated by rapid-fire confirmation votes on federal district and appellate judges, alongside senior agency appointments. Meanwhile, Democratic senators have utilized procedural delays where possible to scrutinize nominees' records, warning that rushing lifetime judicial appointments during a lame-duck transition undermines bipartisan Senate traditions."
+            },
+            {
+                "subtitle": "Bipartisan Permitting Overhaul Marks Rare Breakthrough in Polarized Session",
+                "text": "Despite sharp partisan divisions over federal spending and executive oversight, Congress achieved a notable legislative breakthrough this week by passing the Bipartisan American Affordability and Jobs Act of 2026. The sweeping federal permitting reform package—designed to accelerate environmental reviews, modernize judicial timelines, and streamline interstate energy transmission and infrastructure approvals—cleared the House and advanced to the president's desk with broad cross-party support.\n\nSupporters from industrial states and energy-producing regions hailed the legislation as a generational step toward lowering household utility costs, strengthening electric grid reliability, and unblocking stalled domestic manufacturing projects. Business coalitions and labor unions alike praised the compromise for balancing environmental review standards with predictable project timelines. Still, progressive environmental advocates expressed reservations that tightened litigation windows could limit community challenges to fossil fuel pipelines, illustrating the delicate political compromises required to move major legislation in a divided Washington."
+            },
+            {
+                "subtitle": "Healthcare Extenders and Defense Priorities Crowd the Year-End Vehicle",
+                "text": "Because the December 11 funding measure is widely viewed as the last reliable legislative train leaving the station this year, dozens of industry coalitions, state officials, and advocacy groups are lobbying fiercely to attach specialized provisions to the bill. Medical associations and rural hospital networks are pressing lawmakers to include Medicare physician payment adjustments and telehealth extensions before temporary authorizations lapse on December 31.\n\nAt the same time, defense policy negotiators are working to finalize annual military authorization provisions, addressing servicemember pay raises, Indo-Pacific deterrence funding, and domestic munitions procurement. Foreign policy disputes over overseas security assistance and executive war powers have further complicated talks, with lawmakers across both parties demanding greater congressional consultation on international deployments. Senior appropriators cautioned that overloading the funding bill with contentious policy riders could jeopardize the fragile bipartisan coalition needed to pass the measure through the Senate."
+            },
+            {
+                "subtitle": "Washington Braces for Divided Government and New Oversight Battles in 2027",
+                "text": "Whether lawmakers settle on a brief stopgap extension or a broader year-end spending compromise, both parties recognize that the current lame-duck session marks a pivotal hinge point in American governance. Once the 120th Congress convenes in January, the political calculus on Capitol Hill will shift dramatically toward divided government, setting the stage for prolonged negotiations over federal debt limits, expiring tax provisions, and aggressive committee oversight of executive agencies.\n\nFor now, congressional leaders remain focused on preventing an administrative funding lapse just weeks before the holidays—a scenario neither party wants to explain to voters weary of Washington brinkmanship. With target adjournment set for December 18, the coming days will test whether bipartisan pragmatism can once again prevail over ideological gridlock before the gavel falls on the current Congress."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Congressional Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal legislation, national elections, and public policy dynamics across the United States for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Washington Cuts $4 Billion in Aid to Israel as Jerusalem Charts a Path Away From American Dependence",
         "slug": "washington-cuts-4-billion-aid-israel-jerusalem-charts-path-away-american-dependence",
         "image": "/images/washington-cuts-4-billion-aid-israel-american-dependence.webp",
