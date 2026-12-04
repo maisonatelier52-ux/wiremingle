@@ -1,6 +1,49 @@
 [
     {
         "category": "business",
+        "title": "US Likely Added a Solid 90,000 Jobs in November as AI Boom Creates Factory and Construction Work",
+        "slug": "us-likely-added-solid-90000-jobs-november-ai-boom-creates-factory-construction-work",
+        "image": "/images/us-november-jobs-ai-boom-factory-construction.webp",
+        "date": "December. 04, 2026",
+        "shortdescription": "Economists project steady U.S. payroll expansion for November, anchored by strong hiring in electrical contracting, heavy industrial construction, and advanced manufacturing tied to the nationwide buildout of artificial intelligence data centers.",
+        "description": [
+            {
+                "subtitle": "Steady Payroll Growth Signals Durable Demand Beyond White-Collar Tech",
+                "text": "The American labor market is projected to have added roughly 90,000 net nonfarm jobs in November, underscoring a remarkably resilient hiring environment powered increasingly by physical infrastructure rather than software engineering alone. Ahead of the Labor Department's monthly employment report, consensus forecasts from Wall Street economists and regional business surveys point to steady payroll gains alongside a stable unemployment rate hovering near 4.1 percent—a reading that highlights balanced labor supply without triggering acute wage-price spirals.\n\nWhile corporate hiring across traditional office roles, media, and consumer-facing retail remained relatively measured heading into the winter quarter, demand for skilled trades, electrical technicians, and factory assembly specialists surged. Economists note that the artificial intelligence investment cycle has entered a deeply physical phase, translating billions of dollars in cloud computing capital budgets into concrete, steel, and high-voltage grid installations across dozens of states."
+            },
+            {
+                "subtitle": "Data Center Mega-Projects Drive Surge in Skilled Trades and Construction",
+                "text": "Across Virginia, Texas, Ohio, Arizona, and the Pacific Northwest, massive data center campuses and semiconductor fabrication plants are reshaping local labor markets. General contractors and specialty engineering firms report intense competition to recruit licensed electricians, HVAC cooling specialists, structural steelworkers, and heavy equipment operators capable of meeting aggressive construction timelines.\n\nUnlike conventional commercial office buildings, modern AI computing hubs require multi-megawatt electrical substations, redundant backup generation arrays, and closed-loop liquid cooling systems. Industry trade groups estimate that a single hyperscale server campus employs thousands of construction workers at peak buildout, sustaining multi-year employment pipelines for union halls and regional subcontractors. Consequently, nonresidential specialty trade payrolls have emerged as one of the most reliable engines of middle-class wage growth throughout 2026."
+            },
+            {
+                "subtitle": "Advanced Manufacturing Benefits From Domestic Hardware Assembly",
+                "text": "Parallel to the construction boom, American factory floors are absorbing thousands of new production workers as technology firms localize critical links in their hardware supply chains. Domestic plants producing high-voltage transformers, server racks, fiber-optic cabling, and power distribution switchgear have expanded shift schedules to clear multi-quarter order backlogs.\n\nProduction managers report that hiring is no longer limited to entry-level assembly; manufacturers are actively recruiting CNC machinists, robotics maintenance technicians, and quality-assurance inspectors to oversee automated fabrication lines. Although higher commercial borrowing costs have weighed on traditional interest-sensitive segments such as residential homebuilding and conventional automotive parts, the structural demand from AI infrastructure and grid modernization has provided a decisive counterweight across industrial hubs."
+            },
+            {
+                "subtitle": "Federal Reserve Weighs Balanced Labor Numbers Ahead of December Policy Meeting",
+                "text": "For monetary policymakers at the Federal Reserve, a 90,000-job monthly print represents an encouraging middle ground—strong enough to quell fears of an abrupt economic downturn, yet moderate enough to avoid reigniting broad-based service inflation. Ahead of the Federal Open Market Committee's final policy meeting of the year, central bankers are closely examining average hourly earnings and labor force participation rates alongside the headline payroll total.\n\nBond traders and equity strategists note that steady, non-inflationary job creation gives the Fed flexibility to navigate lingering price pressures in housing and healthcare without feeling forced into emergency rate cuts or sudden tightening. At the same time, Fed officials continue monitoring potential labor bottlenecks in specialized construction trades, where signing bonuses and overtime pay remain elevated due to scarce certified talent."
+            },
+            {
+                "subtitle": "Workforce Training and Regional Economies Adapt to the Infrastructure Shift",
+                "text": "The geographic footprint of the November hiring wave illustrates a broader realignment in the American economy. States offering abundant land, industrial power capacity, and streamlined permitting—particularly across the Midwest and Mountain West—are capturing a growing share of capital-intensive industrial employment. Community colleges, technical institutes, and trade unions have responded by expanding accelerated apprenticeship tracks in industrial electrical systems, fiber-optic splicing, and semiconductor cleanroom operations.\n\nAs corporate investment budgets for 2027 take shape, labor economists emphasize that the durability of the U.S. expansion will depend heavily on bridging the skills gap for blue-collar technical roles. If contractors and manufacturers can continue training new cohorts of specialized tradespeople, the physical buildout of the digital economy promises to sustain solid American job growth well into the coming year."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Business & Economics Correspondent",
+            "bio": "Ramon T. Maris covers U.S. labor markets, manufacturing, monetary policy, and corporate capital strategy for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "business",
         "title": "US Manufacturing Extends Expansion Streak as Companies Race to Reshore AI Hardware and Industrial Supply Chains",
         "slug": "us-manufacturing-extends-expansion-streak-companies-race-reshore-ai-hardware-supply-chains",
         "image": "/images/us-manufacturing-reshoring-ai-hardware-supply-chain.webp",
