@@ -1,6 +1,49 @@
 [
     {
         "category": "business",
+        "title": "Trump Claims There ‘Is No Real Inflation,’ Demands Fed Cut Rates",
+        "slug": "trump-claims-there-is-no-real-inflation-demands-fed-cut-rates",
+        "image": "/images/trump-fed-rate-cut-inflation-demand.webp",
+        "date": "December. 07, 2026",
+        "shortdescription": "President Donald Trump stepped up public pressure on the Federal Reserve ahead of its December policy meeting, asserting that domestic price pressures have largely dissipated and urging central bankers to aggressively lower borrowing costs.",
+        "description": [
+            {
+                "subtitle": "White House Escalates Public Pressure Ahead of Pivotal December Policy Meeting",
+                "text": "President Donald Trump sharpened his rhetoric against the Federal Reserve this week, declaring that there 'is no real inflation' remaining in the American economy and calling on central bank policymakers to deliver immediate, substantial interest rate cuts. Speaking to reporters and business leaders ahead of the Federal Open Market Committee's final policy gathering of the year, Trump argued that elevated benchmark borrowing rates are unnecessarily throttling commercial expansion, depressing residential housing turnover, and inflating federal debt-servicing costs.\n\nThe president's remarks represent one of his most direct interventions into monetary policy since the November midterm elections shifted congressional dynamics. Administration economic advisers echoed the call, pointing to moderating energy prices, resilient domestic industrial production, and stabilizing supply chains as evidence that restrictive monetary policy has outlived its usefulness. For corporate borrowers and prospective homebuyers, the White House's campaign for looser credit conditions underscores growing political impatience with the pace of monetary normalization."
+            },
+            {
+                "subtitle": "Data Divergence: Sticky Core Services Versus Cooling Energy Costs",
+                "text": "While the administration emphasized falling crude oil benchmarks and competitive retail discounting during the holiday shopping season, independent economists and Federal Reserve analysts point to a more nuanced inflation picture beneath the headline figures. Recent consumer and wholesale price reports indicate that although goods inflation has largely cooled, core service categories—including shelter costs, auto insurance premiums, medical care, and municipal utilities—continue rising at an annualized pace above the central bank's two percent target.\n\nCentral bank governors have repeatedly cautioned in recent public appearances that declaring premature victory over inflation risks entrenching elevated price expectations across the broader economy. According to minutes from prior policy discussions and commentary from regional Fed presidents, policymakers remain wary that an aggressive easing cycle amid solid labor market growth and heavy fiscal deficits could reignite upward price pressures in early 2027."
+            },
+            {
+                "subtitle": "Central Bank Independence Faces Renewed Scrutiny in Washington",
+                "text": "The renewed friction between the Oval Office and the Eccles Building has once again placed the institutional independence of the Federal Reserve at the center of national economic debate. Historically, modern presidents have largely refrained from issuing explicit directives regarding interest rate levels to preserve market confidence that monetary policy is guided by empirical data rather than short-term electoral calendars.\n\nFormer central bank officials and institutional bond strategists warn that overt political pressure can complicate market communication, potentially driving long-term Treasury yields higher if international investors question the Fed's commitment to price stability. Conversely, supporters of the president's stance contend that democratically elected leaders have a legitimate mandate to voice concern when high borrowing rates weigh heavily on working households, small businesses, and domestic manufacturing competitiveness."
+            },
+            {
+                "subtitle": "Wall Street and Bond Markets Brace for FOMC Guidance",
+                "text": "Financial markets reacted cautiously to the escalating policy debate, with equity benchmarks trading in narrow ranges and benchmark 10-year Treasury yields hovering near cyclical highs as fixed-income traders recalibrated rate expectations. Futures pricing indicates widespread uncertainty over whether the Federal Reserve will hold its benchmark federal funds rate steady or opt for a modest quarter-point adjustment accompanied by hawkish forward guidance.\n\nPortfolio managers note that corporate treasurers are closely watching the central bank's updated Summary of Economic Projections—often called the 'dot plot'—for clues on the trajectory of borrowing costs through 2027. Real estate developers, regional banks, and capital-intensive industrial firms remain particularly sensitive to any signal suggesting rates will stay higher for longer, as billions in commercial debt face refinancing deadlines over the next twelve months."
+            },
+            {
+                "subtitle": "High Stakes for Households, Small Businesses, and the 2027 Economic Outlook",
+                "text": "Beyond Wall Street trading desks, the outcome of the clash between White House growth ambitions and central bank caution carries tangible consequences for everyday American households. Thirty-year fixed mortgage rates hovering near seven percent have kept millions of would-be homebuyers on the sidelines, while elevated credit card and auto loan rates continue straining middle-income budgets despite steady wage gains.\n\nAs Federal Reserve officials prepare to convene behind closed doors in Washington, they face a delicate balancing act: safeguarding institutional credibility and anchoring long-term inflation without inadvertently tipping a resilient expansion into a broader slowdown. How the committee navigates both the macroeconomic data and intensifying political scrutiny will help define the trajectory of the U.S. economy as it enters 2027."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Business & Economics Correspondent",
+            "bio": "Ramon T. Maris covers U.S. monetary policy, the Federal Reserve, financial markets, and macroeconomic strategy for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "business",
         "title": "US Likely Added a Solid 90,000 Jobs in November as AI Boom Creates Factory and Construction Work",
         "slug": "us-likely-added-solid-90000-jobs-november-ai-boom-creates-factory-construction-work",
         "image": "/images/us-november-jobs-ai-boom-factory-construction.webp",
