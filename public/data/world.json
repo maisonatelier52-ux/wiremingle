@@ -1,6 +1,49 @@
 [
     {
         "category": "world",
+        "title": "Why the Power Struggle Between Lebanon’s Government and Hezbollah Is Intensifying",
+        "slug": "why-power-struggle-between-lebanon-government-and-hezbollah-intensifying",
+        "image": "/images/lebanon-government-hezbollah-power-struggle.webp",
+        "date": "December. 10, 2026",
+        "shortdescription": "Tensions between Beirut's central authorities and the armed political movement Hezbollah have sharpened over state sovereignty, southern border security, reconstruction financing, and control of Lebanon's military monopoly.",
+        "description": [
+            {
+                "subtitle": "A Defining Test Over State Sovereignty and the Monopoly on Arms",
+                "text": "Lebanon's fragile political equilibrium has entered one of its most consequential confrontations in years, as senior leaders in Beirut's central government increasingly assert executive authority over national defense and border security—putting them on a direct collision course with Hezbollah. Long operating as both a powerful parliamentary faction and a heavily armed non-state military force, Hezbollah now faces mounting domestic and international pressure to cede operational control along Lebanon's southern frontier to the regular Lebanese Armed Forces.\n\nCabinet ministers and reformist lawmakers argue that Lebanon can no longer afford a dual-authority system in which critical decisions of war, peace, and cross-border escalation lie outside formal constitutional institutions. Conversely, Hezbollah's leadership maintains that its autonomous defensive capabilities remain essential as long as regional security threats and territorial disputes along the southern border persist, setting up a fierce institutional standoff over who ultimately speaks for—and defends—the Lebanese republic."
+            },
+            {
+                "subtitle": "Post-Conflict Reconstruction Funding Hinges on Institutional Reform",
+                "text": "At the heart of the intensifying struggle is the urgent question of how Lebanon will finance the massive reconstruction of devastated southern towns, municipal power grids, and road networks. International donor conferences, Gulf Arab sovereign funds, and Western financial institutions have signaled clearly that billions of dollars in recovery aid and concessional loans will remain frozen unless Beirut demonstrates verifiable state control over ports, customs corridors, and security deployments.\n\nFor Prime Minister and cabinet officials trying to pull the country out of a multi-year economic depression, unlocking international reconstruction capital is an existential priority. Yet every attempt to enforce strict state oversight at border crossings, aviation hubs, and municipal relief distribution channels has triggered pushback from Hezbollah-aligned politicians, who view externally conditioned aid as an effort to leverage economic hardship for political disarmament."
+            },
+            {
+                "subtitle": "Deployment of the Lebanese Armed Forces Along the Southern Frontier",
+                "text": "On the ground, friction has centered sharply on the expanding mandate of the Lebanese Armed Forces (LAF) in southern governorates. Under international ceasefire monitoring frameworks and United Nations Security Council resolutions, the regular national army has been tasked with dismantling unauthorized weapons depots, clearing armed checkpoints, and patrolling buffer zones alongside international peacekeepers.\n\nWhile Western and regional diplomatic envoys have pledged logistical backing, fuel supplies, and tactical equipment to bolster the LAF's capacity, commanders on the ground navigate an extraordinarily delicate environment. Any misstep risks sparking internal sectarian confrontation, yet slow or selective enforcement threatens to undermine Beirut's credibility with international monitors and leave southern border communities trapped in perpetual insecurity."
+            },
+            {
+                "subtitle": "Shifting Regional Alignments Leave Hezbollah Navigating New Constraints",
+                "text": "The domestic power struggle is also being shaped by dramatic geopolitical realignments across the broader Middle East. Disrupted regional supply corridors, shifting dynamics in neighboring Syria, and sustained military and financial pressure on Tehran's regional network have narrowed Hezbollah's strategic room for maneuver compared with previous decades.\n\nAt home, non-sectarian civic groups, rival Christian and Sunni parliamentary blocs, and even weary segments of the southern electorate have grown increasingly vocal in demanding an end to parallel military structures. Many citizens, exhausted by prolonged displacement, currency collapse, and infrastructure decay, argue that Lebanon's survival depends on restoring normal sovereign governance and normalizing economic ties with international partners."
+            },
+            {
+                "subtitle": "Parliamentary Deadlock and the Road Ahead for Beirut",
+                "text": "Despite growing momentum among reform-minded factions, Hezbollah retains deep institutional roots, disciplined grassroots social networks, and formidable parliamentary leverage capable of stalling executive appointments and legislative agendas. Within Beirut's parliament, rival coalitions remain locked in tense negotiations over judicial independence, banking sector restructuring, and municipal governance.\n\nPolitical analysts caution that the standoff is unlikely to resolve through a single dramatic decree. Instead, Lebanon faces a protracted, high-stakes contest of wills—one that will determine whether the state can finally consolidate sovereign authority over its territory and finances, or remain paralyzed by competing centers of power."
+            }
+        ],
+        "author": {
+            "name": "Evelyn St. Claire",
+            "role": "Senior Foreign & Middle East Correspondent",
+            "bio": "Evelyn St. Claire covers international diplomacy, armed conflicts, Middle Eastern geopolitics, and regional security affairs for WireMingle.",
+            "image": "/images/evelyn-st-claire.webp",
+            "slug": "evelyn-st-claire",
+            "email": "evelyn.stclaire@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "world",
         "title": "Spaniards Vote in an Election Dominated by Housing Issues and Potential Far-Right Gains",
         "slug": "spaniards-vote-election-dominated-housing-issues-potential-far-right-gains",
         "image": "/images/spain-election-housing-crisis-far-right-gains.webp",
