@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "Democrats Ran on Affordability. How Much Can They Do to Actually Bring Costs Down?",
+        "slug": "democrats-ran-on-affordability-how-much-can-they-do-bring-costs-down",
+        "image": "/images/democrats-affordability-agenda-household-costs.webp",
+        "date": "December. 11, 2026",
+        "shortdescription": "Fresh off capturing congressional majorities on a pledge to ease household living expenses, incoming Democratic lawmakers confront the hard realities of divided government, Senate procedural hurdles, and economic forces beyond Capitol Hill's reach.",
+        "description": [
+            {
+                "subtitle": "Midterm Mandate Meets the Constraints of Divided Government",
+                "text": "When voters handed Democrats control of both the House of Representatives and the Senate in November's midterm elections, the message from battleground suburbs and working-class districts was unmistakable: everyday household expenses—from groceries and monthly utility bills to child care and housing—remain painfully out of reach. Throughout the campaign, Democratic candidates centered their pitch on practical economic relief, promising to use congressional authority to lower costs for middle-income families.\n\nYet as the incoming 120th Congress prepares to take the oath of office in January, seasoned lawmakers and independent budget analysts are offering a sobering reality check. Winning legislative majorities does not grant unilateral power to rewrite the tax code or direct executive agencies. Confronting a Republican White House armed with veto authority and a Senate filibuster rule that requires sixty votes for most major bills, Democrats face formidable institutional limits on how quickly—or dramatically—they can deliver tangible price relief."
+            },
+            {
+                "subtitle": "Where Bipartisan Consensus Could Unlock Modest Relief",
+                "text": "Despite deep ideological divides over federal taxation and government regulation, policy strategists identify several targeted areas where incoming Democratic committee chairs and the administration could find common ground. Housing supply and energy infrastructure lead that list. Following recent bipartisan momentum on federal permitting reform, lawmakers in both parties have signaled openness to incentives that encourage local zoning modernization, accelerate multifamily housing construction, and expand interstate electric grid capacity to curb spiking residential utility bills.\n\nHealthcare and prescription drug pricing represent another potential avenue for compromise. Building on earlier bipartisan scrutiny of pharmacy benefit managers—the intermediaries that negotiate drug rebates between manufacturers and insurers—congressional leaders are drafting legislation aimed at increasing pricing transparency and capping out-of-pocket insulin and generic medication expenses. Similarly, extending expiring telehealth flexibilities and addressing surprise medical billing loopholes enjoy broad support across party lines, offering achievable wins that could modestly ease family budgets."
+            },
+            {
+                "subtitle": "Executive Veto Threat Blocks Sweeping Tax and Subsidy Proposals",
+                "text": "On the centerpiece ambitions of the Democratic affordability platform, however, legislative gridlock looms large. Progressive and mainstream Democrats alike campaigned on expanding the Child Tax Credit, subsidizing early childhood care, establishing federal down-payment assistance for first-time homebuyers, and raising corporate and high-earner tax rates to offset the cost of new social programs.\n\nWhite House officials and congressional Republicans have firmly rejected tax increases, arguing that higher corporate levies would dampen domestic job creation, slow capital investment, and ultimately push consumer prices even higher. Republican fiscal hawks also contend that injecting billions in new federal demand-side subsidies—particularly in housing and higher education—risks fueling the very inflation voters want tamed. Without sixty Senate votes or a presidential signature, sweeping fiscal packages stand virtually no chance of becoming law over the next two years."
+            },
+            {
+                "subtitle": "Oversight Gavels Replace Lawmaking as Primary Leverage",
+                "text": "Constrained on major legislation, incoming Democratic leaders are preparing to wield their newly won committee gavels to pressure corporate executives and scrutinize administration trade and regulatory policies. House and Senate oversight panels plan high-profile hearings examining grocery supply-chain pricing, regional utility rate hikes, airline junk fees, and consolidation in healthcare markets.\n\nAt the same time, Democrats intend to challenge the administration's sweeping tariff policies, arguing that broad import duties act as a hidden sales tax on American households purchasing clothing, electronics, and building materials. Administration defenders counter that targeted tariffs protect domestic manufacturing jobs and bolster national economic security—setting up a sustained ideological clash over whether trade protectionism helps or hurts working families."
+            },
+            {
+                "subtitle": "Managing Voter Expectations Ahead of 2028",
+                "text": "Perhaps the greatest challenge facing congressional Democrats is that the most powerful levers over everyday prices—benchmark interest rates, global energy supply, and broad wage growth—sit largely outside Congress's direct control. Decisions by the Federal Reserve on mortgage-influencing borrowing costs and geopolitical shifts affecting crude oil and agricultural shipping will weigh far more heavily on household budgets in 2027 than any single legislative bill.\n\nPolitical analysts note that voters rarely grade governing parties on procedural excuses. If living costs remain stubbornly high heading into the 2028 presidential cycle, neither party will be immune to public frustration. For Democrats, proving they can deliver incremental, measurable relief within a divided Washington—while sharpening a clear economic contrast for the next national election—will define the success or failure of their new majority."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Economics Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal legislation, economic policy, and national elections across the United States for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Capitol Hill Races Against December 11 Shutdown Deadline Amid Lame-Duck Power Shift",
         "slug": "capitol-hill-races-against-december-11-shutdown-deadline-amid-lame-duck-power-shift",
         "image": "/images/capitol-lame-duck-funding-deadline-permitting-reform.webp",
