@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "Trump Signs Bill That Keeps the Government Open and Averts Shutdown. The Next Deadline Is in March",
+        "slug": "trump-signs-bill-keeps-government-open-averts-shutdown-next-deadline-march",
+        "image": "/images/trump-signs-bill-avert-shutdown-march-deadline.webp",
+        "date": "December. 13, 2026",
+        "shortdescription": "President Donald Trump signed a temporary federal spending measure into law, preventing a pre-holiday government shutdown and extending agency operations into March while deferring larger budget battles to the incoming Congress.",
+        "description": [
+            {
+                "subtitle": "Stopgap Measure Prevents Holiday Disruption Across Federal Agencies",
+                "text": "President Donald Trump signed a bipartisan stopgap spending bill into law this weekend, averting a partial federal government shutdown just hours after the previous continuing resolution expired and keeping federal agencies funded through March. The legislation's enactment brings immediate relief to millions of federal employees, military service members, air traffic controllers, and small business contractors who had braced for furloughs or delayed paychecks ahead of the holiday travel season.\n\nCleared by both the House of Representatives and the Senate in rapid succession following weeks of tense behind-the-scenes negotiations, the temporary measure largely preserves current discretionary funding levels while granting agencies limited operational flexibility to cover essential winter programs. White House aides noted that the president signed the bill to maintain economic stability and keep vital public services operating smoothly without disruption."
+            },
+            {
+                "subtitle": "Compromise Defers Full-Year Spending Showdown to the New Congress",
+                "text": "Rather than locking in full-year appropriations across all twelve federal spending bills during the final days of the 119th Congress, congressional negotiators opted for a clean, short-term bridge that pushes the decisive fiscal reckoning into March 2027. That timeline was a central priority for incoming Democratic leaders, who are set to take control of both chambers in January following November's midterm election victories.\n\nDemocratic appropriators argued that locking in twelve-month spending caps under an outgoing majority would have unfairly constrained the incoming 120th Congress before newly elected lawmakers could even be sworn in. Conversely, several conservative Republican fiscal hawks expressed frustration over another continuing resolution, contending that temporary extensions perpetuate baseline spending levels and delay promised reductions in non-defense domestic programs."
+            },
+            {
+                "subtitle": "Key Policy Riders Stripped Out to Secure Bipartisan Passage",
+                "text": "To ensure the bill could clear the Senate's sixty-vote procedural threshold without last-minute partisan derailments, leadership in both parties agreed to strip away several controversial policy riders that had threatened to stall negotiations. Proposed restrictions on executive regulatory authority, contentious immigration enforcement provisions, and disputed changes to environmental review rules were set aside for separate debates in the new year.\n\nEven so, lawmakers managed to include narrow, widely backed extensions for expiring healthcare authorizations, community health center grants, and disaster recovery assistance for states hit by severe storms earlier in the year. Appropriators described the trimmed-down legislative text as a pragmatic compromise designed strictly to keep the lights on while both parties regroup for the spring legislative calendar."
+            },
+            {
+                "subtitle": "Pentagon and Domestic Agencies Navigate Continuing Resolution Constraints",
+                "text": "While avoiding a shutdown spared the economy from immediate turbulence, defense officials and agency administrators cautioned that operating under prolonged continuing resolutions carries tangible operational drawbacks. Under stopgap funding, federal departments are generally prohibited from launching new multi-year procurement contracts or adjusting personnel allocations to reflect shifting operational needs.\n\nPentagon planners noted that delayed full-year defense appropriations complicate long-term munitions manufacturing schedules and shipyard modernization timelines, while domestic cabinet agencies face uncertainty over staffing levels and grant disbursements. Business groups and municipal leaders urged lawmakers to use the three-month window constructively rather than waiting until the eve of the March deadline to begin serious budget talks."
+            },
+            {
+                "subtitle": "Setting the Stage for High-Stakes Divided Government Negotiations in March",
+                "text": "With the ink dry on the December stopgap, Washington's attention already turns toward a far more consequential fiscal confrontation in March 2027. By the time the new funding deadline arrives, divided government will be in full force—pitting a Democratic-led House and Senate against a Republican White House over total federal spending, defense versus domestic priorities, and broader fiscal discipline.\n\nPolitical strategists expect the March showdown to serve as the first major governance test of the new congressional era. Whether the White House and the incoming congressional majorities can forge a durable full-year budget agreement—or find themselves back on the brink of another high-wire shutdown standoff—will set the tone for legislative cooperation over the next two years."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Congressional Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal legislation, national elections, and public policy dynamics across the United States for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Democrats Ran on Affordability. How Much Can They Do to Actually Bring Costs Down?",
         "slug": "democrats-ran-on-affordability-how-much-can-they-do-bring-costs-down",
         "image": "/images/democrats-affordability-agenda-household-costs.webp",
