@@ -1,6 +1,49 @@
 [
     {
         "category": "world",
+        "title": "Strong Earthquake in Northwest China Kills at Least 62 as Rescuers Search in Freezing Temperatures",
+        "slug": "strong-earthquake-northwest-china-kills-at-least-62-rescuers-freezing-temperatures",
+        "image": "/images/northwest-china-earthquake-freezing-rescue.webp",
+        "date": "December. 14, 2026",
+        "shortdescription": "A powerful shallow earthquake struck a mountainous border region in northwest China overnight, collapsing rural homes, severing power and water lines, and forcing emergency teams to race against sub-zero winter temperatures to reach trapped survivors.",
+        "description": [
+            {
+                "subtitle": "Shallow Tremor Strikes High-Altitude Communities Before Dawn",
+                "text": "A powerful earthquake shook remote, mountainous counties across northwest China overnight, killing at least 62 people, injuring hundreds more, and leaving rescue crews scrambling through snow-dusted rubble in punishingly sub-zero temperatures. Seismological monitors recorded the tremor at a relatively shallow depth beneath the rugged highland terrain, amplifying surface shaking across rural farming villages where many older brick-and-timber dwellings proved vulnerable to violent lateral jolts.\n\nTerrified residents ran into dark, freezing streets as aftershocks rattled fragile structures and triggered localized landslides along steep valley roads. Emergency medical convoys, fire brigades, and specialized urban search-and-rescue units were dispatched immediately from neighboring provincial capitals, navigating icy mountain passes and cracked asphalt to reach the hardest-hit townships."
+            },
+            {
+                "subtitle": "Sub-Zero Cold Turns Rescue Window Into an Urgent Race Against Time",
+                "text": "With nighttime temperatures plunging well below freezing across the high-altitude plateau, disaster relief coordinators warned that hypothermia poses nearly as severe a threat to trapped survivors and displaced families as structural collapse itself. Rescue teams equipped with thermal-imaging cameras, acoustic listening sensors, and hydraulic cutting tools worked under portable floodlights throughout the early morning hours to locate voices beneath fallen masonry.\n\nAt temporary staging grounds erected on open athletic fields and town squares, emergency workers pitched rows of insulated relief tents, distributed heavy winter coats, quilts, and coal-fired heating stoves, and established mobile field kitchens to provide hot meals. Medical personnel set up triage units to treat fractures, crush injuries, and cold-exposure cases while coordinating helicopter evacuations for critically injured patients."
+            },
+            {
+                "subtitle": "Damaged Power Grids, Highways, and Communications Slow Relief Convoys",
+                "text": "The seismic shock knocked out regional electrical substations, snapped high-voltage transmission towers, and disrupted cellular telecommunications across several rural districts. Utility crews worked in frigid winds to restore emergency generator power to local hospitals and emergency command centers, while highway engineering teams deployed heavy bulldozers to clear rockfalls blocking primary arterial routes into isolated mountain valleys.\n\nWater supply pipelines in multiple villages were also ruptured by shifting earth, prompting relief authorities to dispatch tanker trucks carrying potable water and bottled supplies. National disaster-management ministries activated high-level emergency response protocols, ordering neighboring provinces to mobilize backup medical teams, portable power stations, and prefabricated winter shelters."
+            },
+            {
+                "subtitle": "Seismic Vulnerability Highlights Rural Building Resilience Challenges",
+                "text": "Northwest China sits along an active tectonic zone where the Indian and Eurasian continental plates converge, making the region historically prone to destructive earthquakes. While major urban centers across the country have adopted rigorous modern seismic building codes over the past two decades, structural engineers note that older, unreinforced masonry homes in remote rural valleys remain acutely exposed during shallow quakes.\n\nLocal officials pledged that once immediate search-and-rescue operations conclude and displaced residents are safely housed, structural engineering teams will conduct comprehensive safety inspections of schools, clinics, and surviving homes before permitting families to return. Scientists also cautioned residents to remain outside damaged structures as moderate aftershocks continue rippling along the fault line."
+            },
+            {
+                "subtitle": "International Condolences and Long-Term Winter Recovery Ahead",
+                "text": "As word of the casualty toll spread, foreign governments, humanitarian organizations, and regional neighbors offered condolences and pledged emergency assistance if requested by Beijing. Relief experts emphasized that the immediate priority remains accounting for every missing resident during the critical 72-hour survival window, followed by sustaining warmth, sanitation, and medical care for thousands of displaced villagers throughout the harsh winter months.\n\nFor communities across the affected highlands, rebuilding will be a formidable undertaking once the ground settles. Beyond clearing debris and restoring permanent electricity and water infrastructure, local authorities face the long-term task of constructing earthquake-resistant winter housing capable of withstanding both future tremors and the unforgiving mountain climate."
+            }
+        ],
+        "author": {
+            "name": "Evelyn St. Claire",
+            "role": "Senior Foreign & Asia-Pacific Correspondent",
+            "bio": "Evelyn St. Claire covers international disasters, diplomacy, Asia-Pacific affairs, and humanitarian crises for WireMingle.",
+            "image": "/images/evelyn-st-claire.webp",
+            "slug": "evelyn-st-claire",
+            "email": "evelyn.stclaire@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "world",
         "title": "Why the Power Struggle Between Lebanon’s Government and Hezbollah Is Intensifying",
         "slug": "why-power-struggle-between-lebanon-government-and-hezbollah-intensifying",
         "image": "/images/lebanon-government-hezbollah-power-struggle.webp",
