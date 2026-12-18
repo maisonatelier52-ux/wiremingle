@@ -1,6 +1,49 @@
 [
     {
         "category": "world",
+        "title": "Australian Inquiry on Antisemitism Finds No Intelligence Failures Before Bondi Hanukkah Shooting",
+        "slug": "australian-inquiry-antisemitism-no-intelligence-failures-bondi-hanukkah-shooting",
+        "image": "/images/australian-inquiry-antisemitism-bondi-hanukkah-shooting.webp",
+        "date": "December. 18, 2026",
+        "shortdescription": "Australia's Royal Commission on Antisemitism and Social Cohesion has found no evidence that intelligence failures could have prevented the deadly 2025 Bondi Hanukkah shooting, while recommending 74 reforms addressing public safety, firearms licensing, hate crimes, and religious discrimination.",
+        "description": [
+            {
+                "subtitle": "Royal Commission Releases Final Findings Into Bondi Tragedy",
+                "text": "Australia's Royal Commission on Antisemitism and Social Cohesion released its final report on Friday, December 18, concluding that the available evidence did not establish that an intelligence failure had prevented authorities from stopping the deadly attack on a Jewish Hanukkah celebration at Sydney's Bondi Beach in 2025.\n\nLed by former High Court judge Virginia Bell, the commission examined the performance of federal intelligence services and law enforcement agencies, alongside the broader rise of antisemitism across Australian society. The three-volume report was formally presented to Governor-General Sam Mostyn and tabled in the Australian Parliament."
+            },
+            {
+                "subtitle": "Inquiry Identifies Shortcomings in Firearms Licensing and Security Planning",
+                "text": "Although the commission did not establish that intelligence failures were responsible for the tragedy, it identified deficiencies in firearms licensing and police planning. The findings highlighted the importance of stronger administrative oversight, clearer institutional responsibilities, and improved cooperation between security agencies.\n\nThe commission recommended more consistent risk assessment procedures for public events and the modernization of firearms registry systems. Its findings distinguish between shortcomings in existing administrative practices and evidence that correcting those shortcomings would necessarily have prevented the attack."
+            },
+            {
+                "subtitle": "Growing Antisemitism Prompts Calls for Nationwide Reforms",
+                "text": "The inquiry examined the experiences of Jewish Australians amid increasing concerns about religious discrimination, harassment, and hate-motivated conduct. Its findings extended beyond national security, identifying antisemitism as a broader social issue requiring coordinated action across public institutions.\n\nAmong its recommendations were improved police training for identifying hate crimes, more comprehensive national reporting systems, and educational initiatives addressing antisemitism. The commission also called for stronger protections for religious communities and greater accountability for online platforms operating in Australia."
+            },
+            {
+                "subtitle": "Albanese Government Supports All 74 Recommendations in Principle",
+                "text": "Prime Minister Anthony Albanese announced that his government supported the commission's 74 recommendations in principle and would begin implementing selected measures. The federal government also committed additional funding to Australia's domestic intelligence agency.\n\nThe proposed reforms cover a wide range of institutions, including schools, universities, healthcare facilities, government departments, and law enforcement agencies. Recommendations concerning healthcare include better systems for documenting complaints involving religious and racial discrimination. The government is expected to consult Jewish community representatives as it develops its response."
+            },
+            {
+                "subtitle": "Jewish Communities Seek Meaningful Action and Long-Term Accountability",
+                "text": "Jewish community representatives cautiously welcomed the report while emphasizing that practical reforms would determine whether its findings lead to meaningful improvements in community safety. For families affected by the Bondi tragedy, the publication represents an important milestone in Australia's examination of the circumstances surrounding the attack.\n\nThe commission's recommendations are not legally binding, leaving federal and state authorities responsible for their implementation. Separate criminal proceedings remain ongoing. The challenge facing Australian policymakers is to translate the inquiry's findings into effective measures that protect religious freedom, address antisemitism, and strengthen social cohesion while preserving civil liberties."
+            }
+        ],
+        "author": {
+            "name": "Evelyn St. Claire",
+            "role": "Senior Foreign & Asia-Pacific Correspondent",
+            "bio": "Evelyn St. Claire covers international disasters, diplomacy, Asia-Pacific affairs, and humanitarian crises for WireMingle.",
+            "image": "/images/evelyn-st-claire.webp",
+            "slug": "evelyn-st-claire",
+            "email": "evelyn.stclaire@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "world",
         "title": "Strong Earthquake in Northwest China Kills at Least 62 as Rescuers Search in Freezing Temperatures",
         "slug": "strong-earthquake-northwest-china-kills-at-least-62-rescuers-freezing-temperatures",
         "image": "/images/northwest-china-earthquake-freezing-rescue.webp",
