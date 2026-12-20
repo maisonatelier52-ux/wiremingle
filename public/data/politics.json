@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "Defense Bill Fails to Advance Despite a Six-Decade Streak of Passage in Congress",
+        "slug": "defense-bill-fails-to-advance-despite-six-decade-streak-passage-congress",
+        "image": "/images/defense-bill-fails-six-decade-congress-streak.webp",
+        "date": "December. 20, 2026",
+        "shortdescription": "A sweeping annual Pentagon policy measure stalled on Capitol Hill amid fierce disputes over executive war powers, social policy riders, and defense procurement priorities, jeopardizing a bipartisan legislative tradition that has held unbroken for more than sixty years.",
+        "description": [
+            {
+                "subtitle": "Historic Legislative Impasse Threatens a Sixty-Year Bipartisan Tradition",
+                "text": "The annual National Defense Authorization Act—long regarded as one of the few reliable legislative pillars capable of uniting a deeply divided Washington—failed to advance in Congress this week, casting sudden uncertainty over a six-decade streak of uninterrupted passage. For more than sixty consecutive years, lawmakers across both chambers have successfully negotiated and enacted the sweeping defense policy blueprint before year's end to set military pay raises, authorize weapons procurement, and establish strategic Pentagon priorities.\n\nThis December, however, bipartisan consensus fractured during final floor maneuvering as sharp ideological clashes over domestic social provisions, overseas military authorities, and defense spending ceilings derailed procedural votes. With the 119th Congress nearing final adjournment ahead of January's partisan handover, senior Armed Services Committee leaders warned that allowing the defense authorization to lapse into the new year sends an unsettling signal to service members, defense contractors, and allied capitals around the world."
+            },
+            {
+                "subtitle": "Contentious Policy Riders and War-Powers Disputes Derail Floor Consensus",
+                "text": "At the center of the breakdown was a fierce dispute over non-budgetary policy riders attached during late-stage negotiations. Conservative lawmakers insisted on preserving provisions restricting certain Pentagon healthcare reimbursements, diversity initiatives, and climate-readiness mandates inside military installations, arguing that defense legislation must reflect core cultural and readiness priorities.\n\nDemocrats countered that turning the annual military authorization into a vehicle for partisan social policy violates decades of committee custom and renders the bill unacceptable to their caucus. Simultaneously, a bipartisan coalition of senators demanded binding guardrails on executive war powers and greater congressional oversight of unapproved regional deployments, further fracturing the fragile coalition needed to overcome procedural hurdles on the floor."
+            },
+            {
+                "subtitle": "Pentagon Readiness, Troop Pay, and Munitions Contracts Face Uncertainty",
+                "text": "Defense Department officials and military service chiefs expressed mounting concern over the practical consequences of the legislative stall. While routine military operations continue under the temporary federal spending bridge enacted earlier this month, the failure to pass a fresh defense authorization halts statutory approvals for special duty bonuses, targeted military pay adjustments, and new multi-year procurement contracts.\n\nAerospace and defense suppliers warned that delayed authorization undermines long-lead manufacturing schedules for air-defense interceptors, naval shipbuilding components, and artillery replenishment. Pentagon planners emphasized that modernizing deterrence capabilities requires multi-year legislative certainty, noting that prolonged delays risk driving up contractor costs and slowing critical deliveries to active-duty forces."
+            },
+            {
+                "subtitle": "Lame-Duck Clock Runs Down Ahead of January Power Shift",
+                "text": "The impasse comes at an unusually delicate moment on Capitol Hill, with incoming Democratic majorities preparing to take control of both the House and Senate in January following November's midterm elections. Outgoing Republican committee chairs urged colleagues to salvage a stripped-down compromise before the current Congress adjourns, warning that restarting complex Armed Services negotiations from scratch in the 120th Congress could cost months of legislative momentum.\n\nYet incoming Democratic negotiators signaled little appetite to accept contentious conservative riders during the final days of the lame-duck session, calculating that stronger committee leverage in January will allow them to reshape Pentagon oversight, procurement audits, and troop welfare programs on their own terms."
+            },
+            {
+                "subtitle": "Allies and Adversaries Watch Washington's Defense Gridlock Closely",
+                "text": "Beyond domestic political calculations, foreign policy analysts cautioned that congressional paralysis on the defense bill carries broader geopolitical implications. NATO partners in Europe and security allies across the Indo-Pacific routinely look to the annual authorization measure as a concrete gauge of American strategic commitment, joint training authorities, and cooperative missile-defense funding.\n\nWhether party leaders can still assemble an eleventh-hour procedural rescue or whether the incoming Congress will be forced to break the deadlock early in 2027, the unprecedented stall underscores how even Washington's most durable bipartisan institutions are no longer immune to deep partisan polarization."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Defense Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal defense legislation, national security policy, and Washington politics for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Trump Signs Bill That Keeps the Government Open and Averts Shutdown. The Next Deadline Is in March",
         "slug": "trump-signs-bill-keeps-government-open-averts-shutdown-next-deadline-march",
         "image": "/images/trump-signs-bill-avert-shutdown-march-deadline.webp",
