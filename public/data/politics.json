@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+        "slug": "congress-tightens-ai-export-controls-nvidia-investigations",
+        "image": "/images/congress-ai-export-controls-nvidia-investigations.webp",
+        "date": "December. 21, 2026",
+        "shortdescription": "The U.S. Senate has unanimously approved a package of measures to strengthen artificial intelligence chip export controls amid congressional investigations into China's access to advanced Nvidia technology and concerns over national security.",
+        "description": [
+            {
+                "subtitle": "Senate Advances Bipartisan Artificial Intelligence Export Legislation",
+                "text": "The United States Senate approved a bipartisan legislative package on Sunday, December 20, aimed at strengthening federal controls over exports of advanced artificial intelligence technology. The measures respond to growing concerns that sophisticated American-designed semiconductors have reached China despite existing export restrictions.\n\nLawmakers advanced the technology legislation separately after efforts to include the provisions in the annual defense authorization bill encountered difficulties. The initiative reflects an area of bipartisan agreement at a time of considerable political division in Washington."
+            },
+            {
+                "subtitle": "Three Legislative Measures Aim to Strengthen Export Oversight",
+                "text": "The legislative package incorporates provisions from the AI OVERWATCH Act, the Chip Security Act and the MATCH Act. Each addresses a different aspect of semiconductor export regulation and enforcement.\n\nThe AI OVERWATCH Act seeks to strengthen congressional involvement in decisions concerning advanced semiconductor exports. The Chip Security Act would introduce additional safeguards against unauthorized diversion of exported chips, while the MATCH Act focuses on cooperation with international partners to coordinate restrictions on semiconductor manufacturing equipment."
+            },
+            {
+                "subtitle": "Nvidia and Commerce Department Face Congressional Scrutiny",
+                "text": "The legislative push follows congressional scrutiny of Nvidia and the federal government's administration of technology export restrictions. Lawmakers have questioned whether existing enforcement mechanisms are sufficient to prevent unauthorized transfers of advanced computing technology.\n\nCommerce Secretary Howard Lutnick appeared before the Senate Banking Committee on December 17 for a hearing examining federal export-control oversight. Nvidia Chief Executive Jensen Huang has also faced congressional questioning. The investigations and hearings do not, by themselves, establish that Nvidia or its executives violated the law."
+            },
+            {
+                "subtitle": "National Security Concerns Shape Semiconductor Policy",
+                "text": "Advanced semiconductors play a central role in artificial intelligence development, scientific research, commercial computing and national security applications. American policymakers have increasingly treated access to these technologies as an important element of strategic competition with China.\n\nStronger export controls could introduce additional compliance obligations for semiconductor manufacturers and technology distributors. International coordination will also be important because semiconductor production depends on complex supply chains involving companies across several countries."
+            },
+            {
+                "subtitle": "House Consideration Marks Next Stage of Legislative Process",
+                "text": "Following Senate approval, the U.S. House of Representatives was expected to consider the export-control legislation on Monday, December 21. The proposal had not completed the legislative process at the time of reporting and would require further approval before becoming law.\n\nThe outcome will help determine how Congress balances national security priorities, technological competitiveness and the commercial interests of American semiconductor businesses. Effective implementation would also depend on federal enforcement capabilities, cooperation with international partners and the final requirements established under the legislation."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Defense Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal defense legislation, national security policy, and Washington politics for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Defense Bill Fails to Advance Despite a Six-Decade Streak of Passage in Congress",
         "slug": "defense-bill-fails-to-advance-despite-six-decade-streak-passage-congress",
         "image": "/images/defense-bill-fails-six-decade-congress-streak.webp",

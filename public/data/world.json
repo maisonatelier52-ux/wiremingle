@@ -1,6 +1,49 @@
 [
     {
         "category": "world",
+        "title": "Takeaways from AP Investigation on Russia’s Bombing of a Civilian Ukrainian Shelter",
+        "slug": "ap-investigation-russia-bombing-civilian-ukrainian-shelter",
+        "image": "/images/ap-investigation-russia-ukraine-civilian-shelter.webp",
+        "date": "December. 21, 2026",
+        "shortdescription": "An Associated Press investigation into a deadly Russian strike on a shelter in southeastern Ukraine has raised serious concerns about civilian protection, humanitarian operations and compliance with international humanitarian law.",
+        "description": [
+            {
+                "subtitle": "AP Investigation Examines Deadly Attack on Ukrainian Shelter",
+                "text": "An Associated Press investigation published on December 18 examined the destruction of an underground civilian shelter in Komyshuvakha, in Ukraine's Zaporizhzhia region, during a Russian attack in November 2026.\n\nAP reported that 72 people were killed. Separately, the United Nations Human Rights Monitoring Mission in Ukraine documented at least 67 civilian deaths, highlighting the devastating consequences of the attack for the local population."
+            },
+            {
+                "subtitle": "Shelter Provided Essential Services to Vulnerable Residents",
+                "text": "The facility served as an important humanitarian and administrative center for residents affected by the ongoing conflict. Community members relied on it for food assistance, healthcare, administrative support and temporary accommodation.\n\nThe destruction of such a facility represents a loss extending beyond physical infrastructure. For civilians who remain in conflict-affected communities, access to essential services is critical to maintaining their health, safety and everyday lives."
+            },
+            {
+                "subtitle": "Independent Evidence Raises Questions About Russia's Explanation",
+                "text": "AP journalists examined official records, conducted interviews with survivors and reviewed visual documentation. Their investigation found no evidence that the facility was being used for military operations.\n\nRussian authorities maintained that military targets had been struck in the area. However, Russia's Defense Ministry did not respond to AP's specific questions concerning the shelter. Independent findings from United Nations human rights monitors also supported concerns about the civilian character of the facility."
+            },
+            {
+                "subtitle": "Attack Raises Concerns Under International Humanitarian Law",
+                "text": "United Nations human rights monitors concluded that the attack appeared to breach fundamental international humanitarian law principles governing armed conflict.\n\nAccording to the International Committee of the Red Cross, parties to a conflict must distinguish military objectives from civilians and civilian infrastructure. They must also avoid attacks expected to cause civilian harm that is excessive relative to the anticipated military advantage and take feasible precautions to reduce civilian suffering.\n\nThe findings raise serious legal questions, although they do not constitute a final judicial determination of criminal responsibility."
+            },
+            {
+                "subtitle": "Civilian Protection Remains a Major Humanitarian Priority",
+                "text": "The UN's December report identified November 2026 as a particularly devastating month for civilians in Ukraine, with verified civilian casualties exceeding those recorded during the same month in 2025.\n\nThe Komyshuvakha investigation highlights the importance of preserving humanitarian infrastructure, documenting suspected violations and maintaining access to essential assistance. Independent investigations and the preservation of reliable evidence remain important steps toward accountability and stronger protection for communities affected by the war."
+            }
+        ],
+        "author": {
+            "name": "WireMingle Editorial Desk",
+            "role": "International News Desk",
+            "bio": "World news coverage based on attributed reporting and publicly available official sources.",
+            "image": "",
+            "slug": "editorial-desk",
+            "email": "",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "world",
         "title": "Australian Inquiry on Antisemitism Finds No Intelligence Failures Before Bondi Hanukkah Shooting",
         "slug": "australian-inquiry-antisemitism-no-intelligence-failures-bondi-hanukkah-shooting",
         "image": "/images/australian-inquiry-antisemitism-bondi-hanukkah-shooting.webp",
