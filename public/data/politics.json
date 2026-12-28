@@ -1,6 +1,49 @@
 [
     {
         "category": "politics",
+        "title": "US Military Will Support Immigration Enforcement With Planes and National Guard Troops, Memos Say",
+        "slug": "us-military-support-immigration-enforcement-planes-national-guard-troops-memos",
+        "image": "/images/us-military-immigration-enforcement-planes-national-guard.webp",
+        "date": "December. 28, 2026",
+        "shortdescription": "Internal federal planning memorandums outline expanded Pentagon logistical backing for domestic immigration authorities, including dedicated military transport aircraft for deportation flights and National Guard personnel assigned to administrative and perimeter support.",
+        "description": [
+            {
+                "subtitle": "Internal Memos Detail Expanded Pentagon Role in Federal Border Logistics",
+                "text": "Newly reviewed internal planning memorandums indicate that the United States military is preparing to significantly expand its logistical and operational support for federal immigration enforcement agencies, deploying military transport aircraft and National Guard personnel to assist with deportation flights, staging hubs, and border-sector infrastructure. According to the planning documents circulated between the Pentagon and the Department of Homeland Security, military airlift assets will be tasked with supplementing civilian charter planes used to repatriate detainees and transport personnel across regional processing centers.\n\nUnder the directives outlined in the memos, National Guard units operating under federal or state-coordinated authorities would also assume expanded duties in administrative processing, vehicle maintenance, surveillance monitoring, and perimeter logistics at staging installations. Administration officials emphasized that the interagency framework is designed to relieve acute capacity bottlenecks inside civilian immigration agencies rather than deploy active-duty combat troops into municipal policing roles."
+            },
+            {
+                "subtitle": "Aviation Capacity and Staging Infrastructure Anchor Operational Plans",
+                "text": "A central pillar of the interagency blueprint involves leveraging Pentagon aviation logistics to accelerate removal operations. Civilian immigration authorities have long relied on contracted commercial charter carriers to conduct domestic transfer and international repatriation flights—a system frequently constrained by aircraft availability, diplomatic landing clearances, and rising charter costs.\n\nBy integrating military turboprop and transport aircraft operating out of defense airfields in the American Southwest, planners aim to establish a higher-tempo aviation pipeline capable of moving detainees between interior detention hubs and designated departure points. The memos also detail plans to utilize existing military base infrastructure for temporary staging, medical screening, and logistical coordination, reducing pressure on overcrowded civilian border processing facilities."
+            },
+            {
+                "subtitle": "Constitutional Boundaries and Legal Scrutiny Over Domestic Military Use",
+                "text": "The expanded reliance on defense assets for domestic immigration enforcement has immediately revived legal and constitutional debate in Washington over the Posse Comitatus Act—the nineteenth-century federal statute that generally prohibits active-duty military personnel from executing domestic civilian law enforcement. Pentagon legal counsel and Justice Department lawyers have spent months reviewing operational guidelines to ensure that military transport crews and National Guard support units remain strictly within statutory boundaries.\n\nUnder existing legal interpretations, providing transportation, intelligence analysis, engineering support, and facility security to civilian federal agencies is permissible so long as service members do not conduct direct arrests, searches, or seizures. Still, civil liberties organizations and constitutional scholars warned that blurring operational lines between military aviation logistics and civilian detention enforcement invites judicial challenges and raises profound questions about civil-military norms."
+            },
+            {
+                "subtitle": "Incoming Democratic Congressional Majorities Signal Sharp Oversight",
+                "text": "News of the planning memos lands just days before the 120th Congress convenes in January, when incoming Democratic majorities will assume control of both the House and Senate Armed Services and Judiciary committees. Incoming committee leaders signaled that they intend to demand full copies of the interagency memorandums, cost estimates, and legal opinions justifying the use of defense appropriations for immigration logistics.\n\nConversely, Republican lawmakers and White House allies defended the directives as a lawful, fiscally responsible deployment of national security resources to uphold federal border statutes. Supporters argued that utilizing idle military airlift capacity and trained National Guard logistics specialists ensures orderly enforcement while allowing civilian Border Patrol agents to focus directly on frontline field operations."
+            },
+            {
+                "subtitle": "Pentagon Readiness and Budget Trade-Offs Heading Into 2027",
+                "text": "Inside the Defense Department, senior commanders and budget analysts are quietly assessing how sustained domestic support missions could affect military readiness, aircraft maintenance cycles, and training schedules entering 2027. With Congress still needing to resolve full-year defense appropriations ahead of the March federal funding deadline, lawmakers will soon face tough choices over how military flight hours and Guard deployments are reimbursed between defense and homeland security accounts.\n\nFor state governors, border communities, and federal personnel on the ground, the memos underscore that immigration enforcement is poised to remain one of the defining interagency tests of the coming year—reshaping both domestic border logistics and the contentious political balance between the White House and the new Congress."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Politics & Defense Correspondent",
+            "bio": "Ramon T. Maris covers Congress, federal defense legislation, national security policy, and Washington politics for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "politics",
         "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
         "slug": "congress-tightens-ai-export-controls-nvidia-investigations",
         "image": "/images/congress-ai-export-controls-nvidia-investigations.webp",
