@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wiremingle.com/sitemap.xml
+Sitemap: https://wiremingle.com/news-sitemap.xml
