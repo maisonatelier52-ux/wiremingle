@@ -1,6 +1,49 @@
 [
     {
         "category": "business",
+        "title": "World Shares Are Mixed After a Pullback in Major Tech Stocks Drags Wall St Lower",
+        "slug": "world-shares-mixed-after-pullback-major-tech-stocks-drags-wall-st-lower",
+        "image": "/images/world-shares-mixed-tech-pullback-wall-street-lower.webp",
+        "date": "December. 30, 2026",
+        "shortdescription": "Global equity benchmarks traded unevenly across Europe and Asia as late-year profit-taking in heavyweight semiconductor and cloud computing shares pulled the S&P 500 and Nasdaq lower in thin holiday trading.",
+        "description": [
+            {
+                "subtitle": "Late-Year Profit-Taking Weighs on Mega-Cap Technology Leaders",
+                "text": "Global stock markets delivered a mixed performance on Wednesday after a broad pullback in heavyweight technology, semiconductor, and cloud computing shares dragged Wall Street benchmarks lower during thin year-end trading. In New York, the tech-heavy Nasdaq Composite and the benchmark S&P 500 retreated as institutional portfolio managers locked in substantial 2026 gains across artificial intelligence bellwethers, while the blue-chip Dow Jones Industrial Average held comparatively steadier thanks to modest rotation into defensive healthcare and consumer staples equities.\n\nTrading desks noted that reduced year-end volume amplified price swings across high-beta growth names. After a turbulent final quarter marked by landmark initial public offerings, shifting export-control headlines, and ongoing debates over corporate data-center capital expenditure, fund managers appeared reluctant to carry concentrated technology exposure into the final trading sessions before the new year."
+            },
+            {
+                "subtitle": "Asian and European Bourses Diverge Amid Regional Chip and Currency Moves",
+                "text": "Across the Asia-Pacific region, major indices struggled for clear direction following the Wall Street decline. Benchmarks in Tokyo and Seoul edged lower as export-oriented electronics suppliers and memory-chip fabricators tracked weakness in U.S. semiconductor peers, while Hong Kong and Shanghai traded mixed amid cautious investor positioning ahead of 2027 industrial policy signals.\n\nIn Europe, morning trading proved marginally more resilient, with Frankfurt, Paris, and London indices hovering near flat lines. Gains in European energy majors, industrial machinery exporters, and banking shares helped offset modest declines among continental semiconductor equipment suppliers still navigating transatlantic trade friction over updated chip export licensing rules."
+            },
+            {
+                "subtitle": "Treasury Yields and Federal Reserve Expectations Keep Traders Cautious",
+                "text": "Beyond equity-sector rotation, fixed-income markets continued exerting steady influence over stock valuations. Benchmark U.S. 10-year Treasury yields remained elevated as bond traders weighed resilient domestic employment figures against lingering core service-sector inflation and heightened political scrutiny surrounding Federal Reserve independence.\n\nPortfolio strategists emphasized that with borrowing costs remaining well above pre-2022 averages, high-multiple technology equities face a higher valuation bar heading into 2027. Investors are closely watching whether corporate earnings growth outside mega-cap technology can broaden sufficiently to support index-level returns if interest rates stay restrictive through the first half of the coming year."
+            },
+            {
+                "subtitle": "Energy, Metals, and Defensive Sectors Cushion Broader Portfolio Moves",
+                "text": "While growth equities paused, commodity-linked and defensive sectors provided pockets of stability across global exchanges. Crude oil benchmarks traded in narrow ranges as traders balanced steady winter demand against ongoing geopolitical developments in the Middle East and maritime shipping adjustments along Red Sea corridors.\n\nMeanwhile, utilities, insurance carriers, and dividend-paying consumer staples attracted steady institutional inflows as pension funds and asset allocators completed year-end rebalancing. Market analysts observed that a healthy rotation out of crowded momentum trades into lagging cyclical and value sectors could establish a more balanced foundation for equity markets in early 2027."
+            },
+            {
+                "subtitle": "Setting the Stage for 2027 Market Dynamics",
+                "text": "With only a handful of trading hours remaining in 2026, Wall Street and international bourses are turning their focus squarely toward January's incoming economic data, fourth-quarter corporate earnings season, and a new congressional calendar in Washington. Whether mega-cap technology stocks quickly regain upward momentum or yield leadership to a wider cross-section of industrial, financial, and international equities will be one of the defining market storylines as global trading resumes in the new year."
+            }
+        ],
+        "author": {
+            "name": "Ramon T. Maris",
+            "role": "Senior Business & Markets Correspondent",
+            "bio": "Ramon T. Maris covers Wall Street equities, global stock exchanges, monetary policy, and corporate earnings for WireMingle.",
+            "image": "/images/ramon-t-maris.webp",
+            "slug": "ramon-t-maris",
+            "email": "ramon.maris@wiremingle.com",
+            "twitter": "",
+            "facebook": "",
+            "instagram": "",
+            "substack": "",
+            "medium": ""
+        }
+    },
+    {
+        "category": "business",
         "title": "Trump Reportedly Emails Federal Reserve Governors Directly to Press for Lower Interest Rates",
         "slug": "trump-reportedly-emails-federal-reserve-governors-directly-press-lower-interest-rates",
         "image": "/images/trump-emails-fed-governors-lower-interest-rates.webp",
